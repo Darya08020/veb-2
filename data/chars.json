@@ -5,7 +5,7 @@
     "age": "21",
     "birthday": "11 мая 1991 года",
     "nation": "немец",
-    "img": "../images/theo.jpg"
+    "img": "./images/theo.jpg"
   },
   {
     "id": "2",
@@ -13,7 +13,7 @@
     "age": "22",
     "birthday": "31 октября 1990 года",
     "nation": "швейцарец",
-    "img": "../images/mark.jpg"
+    "img": "./images/mark.jpg"
   },
   {
     "id": "3",
@@ -21,7 +21,7 @@
     "age": "19",
     "birthday": "18 августа 1993 года",
     "nation": "латино",
-    "img": "../images/percy.jpg"
+    "img": "./images/percy.jpg"
   },
   {
     "id": "4",
@@ -29,7 +29,7 @@
     "age": "21",
     "birthday": "11 мая 1991 года",
     "nation": "немка",
-    "img": "../images/scar.jpg"
+    "img": "./images/scar.jpg"
   },
   {
     "id": "5",
